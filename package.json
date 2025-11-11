@@ -1,0 +1,33 @@
+{
+  "name": "@test-erp/monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Monorepo for UI library with Web and Expo support",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean",
+    "test": "turbo run test",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\"",
+    "dev:web": "npm run dev --workspace=@test-erp/web-demo",
+    "dev:expo": "npm run dev --workspace=@test-erp/expo-demo",
+    "dev:ui": "npm run dev --workspace=@test-erp/ui",
+    "build:ui": "npm run build --workspace=@test-erp/ui"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.1",
+    "prettier": "^3.2.5",
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "packageManager": "npm@10.2.4"
+}
